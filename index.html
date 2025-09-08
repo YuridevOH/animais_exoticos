@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animais exóticos</title>
+
+    <link rel="stylesheet" href="css/estilo.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jaro:opsz@6..72&display=swap">
+    <link rel="icon" href="https://img.icons8.com/color/48/000000/chinchilla.png" type="image/png">
+
+<style>
+        /* Formatação de texto */
+        h2, h3, h4, h5, h6, p, a {
+            font-family: 'Jaro', sans-serif;
+            color: rgb(0, 0, 0); /* Cor do texto */
+        }
+
+        h1 {
+            font-family: 'Jaro', sans-serif;
+            color: rgb(0, 217, 255); /* Cor do texto */
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>4 animais exóticos que você pode ter em casa!</h1>
+        <br>
+        <nav>
+            <ul>
+                <li><a href="Index.html">Home Page</a></li>
+                <li><a href="Cacatua.html">Cacatua</a></li>
+                <li><a href="Jiboia.html">Jiboia</a></li>
+                <li><a href="Tartaruga-tigre-d’água.html">Tartaruga-tigre-d’água</a></li>
+                <li><a href="Rato_Twister.html">Rato Twister</a></li>
+                <li><a href="#" onclick="confirmar()">Animais Super Exóticos</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="content">
+        <h2>Animais exóticos</h2>
+        <p>Veja a seguir 4 animais que você pode ter em casa:</p>
+        <br>
+        <div class="gallery">
+            <div class="animal">
+                <img src="imagens/cacatua.jpg" alt="Cacatua">
+                <a href="Cacatua.html" class="btn">Cacatua <br> <br> Saiba mais</a>
+            </div>
+            
+            <div class="animal">
+                <img src="imagens/jiboia.jpg" alt="Jiboia">
+                <a href="Jiboia.html" class="btn">Jiboia <br> <br> Saiba mais</a>
+            </div>
+            
+            <div class="animal">
+                <img src="imagens/tartaruga.jpg" alt="Tartaruga-tigre-d’água">
+                <a href="Tartaruga-tigre-d’água.html" class="btn">Tartaruga-tigre-d’água <br><br> Saiba mais</a>
+            </div>
+            
+            <div class="animal">
+                <img src="imagens/rato twister.png" alt="Rato Twister">
+                <a href="Rato_Twister.html" class="btn">Rato Twister <br> <br> Saiba mais</a>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2024 Animais exóticos - Todos os direitos reservados</p>
+    </footer>
+
+    <script>
+        function confirmar() {
+            if (confirm("Ao apertar 'ok', você será mandando a uma página feita apenas como conteúdo adicional e puramente recreativo. Não leve nada a sério")) {
+                window.location.href = "Animais_Super_Exóticos.html";
+            }
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,107 @@
+/* Reset de margens e padding */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+header {
+    background-color: #343a40;
+    color: #fff;
+    padding: 20px 0;
+    text-align: center;
+    box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.1);
+}
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+nav ul li {
+    display: inline;
+    margin-right: 20px;
+}
+nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+nav ul li a:hover {
+    color: #ffc107;
+}
+
+/* Estilos para o conteúdo */
+.content {
+    padding: 40px; /* Aumentando o preenchimento */
+    text-align: center; /* Centralizando o conteúdo */
+    background: linear-gradient(175deg, #7e84d9, #00fff6);
+    background-size: 400% 400%;
+    animation: GradientAnimation 6s ease infinite;
+}
+
+@keyframes GradientAnimation {
+    0% {background-position:52% 0%}
+    50% {background-position:49% 100%}
+    100% {background-position:52% 0%}
+}
+
+
+.content h2 {
+    margin-bottom: 20px; /* Adicionando um espaço inferior ao título */
+font-size: 7ch;
+}
+
+
+/* Estilos para a galeria */
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+.animal {
+    width: calc(23% - 20px);
+    margin-bottom: 40px;
+    text-align: center;
+    background-color: #fff;
+    border-radius: 5px;
+    box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+.animal:hover {
+    transform: translateY(-5px);
+}
+.animal img {
+    max-width: 100%;
+    height: auto;
+    border-top-left-radius: 5px;
+    border-top-right-radius: 5px;
+}
+.animal .btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 20px; /* Defina o preenchimento (padding) do botão */
+    background-color: #007bff;
+    color: #fff;
+    text-decoration: none;
+    border: none;
+    border-radius: 20px;
+    transition: background-color 0.3s ease;
+}
+
+.animal .btn:hover {
+    background-color: #0056b3;
+}
+
+/* Estilos para o rodapé */
+footer {
+    background-color: #343a40;
+    color: #fff;
+    text-align: center;
+    padding: 20px 0;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    box-shadow: 0px -2px 5px rgba(0, 0, 0, 0.1);
+}
+

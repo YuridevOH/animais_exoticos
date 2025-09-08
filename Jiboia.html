@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jiboia</title>
+
+    <link rel="stylesheet" href="css/estilo.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jaro:opsz@6..72&display=swap">
+    <link rel="icon" href="https://img.icons8.com/color/48/000000/snake.png" type="image/png">
+
+    <style>
+        /* Formatação de texto */
+        h2, h3, h4, h5, h6, a {
+            font-family: 'Jaro', sans-serif;
+            color: rgb(0, 0, 0); /* Cor do texto */
+        }
+
+        h1 {
+            font-family: 'Jaro', sans-serif;
+            color: rgb(0, 217, 255); /* Cor do texto */
+        }
+
+        /* Quebra de texto automática */
+        p {
+            word-wrap: break-word;
+        }
+
+        /* Margem inferior para evitar que o footer tampe o texto */
+        .content {
+            margin-bottom: 50px;
+        }
+
+        /* Estilos para a caixa da imagem */
+        .imagem-box {
+            max-width: 50%; /* Largura máxima */
+            margin: 0 auto; /* Centralizar na página */
+            text-align: center; /* Alinhar conteúdo */
+        }
+
+        /* Estilos para a caixa do texto */
+        .texto-box {
+            background-color: #f8f9fa; /* Cor de fundo */
+            padding: 20px; /* Espaçamento interno */
+            border-radius: 10px; /* Borda arredondada */
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Sombra */
+            max-width: 80%; /* Largura máxima */
+            margin: 0 auto; /* Centralizar na página */
+            text-align: justify; /* Alinhar texto */
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Jiboia</h1>
+        <br>
+        <nav>
+            <ul>
+                <li><a href="Index.html">Home Page</a></li>
+                <li><a href="Cacatua.html">Cacatua</a></li>
+                <li><a href="Jiboia.html">Jiboia</a></li>
+                <li><a href="Tartaruga-tigre-d’água.html">Tartaruga-tigre-d’água</a></li>
+                <li><a href="Rato_Twister.html">Rato Twister</a></li>
+                <li><a href="#" onclick="confirmar()">Animais Super Exóticos</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="content">
+        <h2>Descrição da Jiboia</h2>
+        <div class="imagem-box">
+            <img src="imagens/jiboia.jpg" alt="Jiboia" style="max-width: 100%; height: auto;">
+        </div>
+        <div class="texto-box">
+            <p style="font-size: 24px;">A jiboia é uma serpente não venenosa que habita florestas tropicais da América do Sul, Central e México. 
+                Ela é conhecida por sua coloração variada e seu comportamento dócil. 
+                As jiboias são frequentemente criadas em cativeiro como animais de estimação devido à sua facilidade de manuseio e baixos requisitos de cuidados. 
+                No entanto, são animais que exigem um ambiente adequado, alimentação regular e espaço para se movimentar.</p>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2024 Animais exóticos - Todos os direitos reservados</p>
+    </footer>
+
+    <script>
+        function confirmar() {
+            if (confirm("Ao apertar 'ok', você será mandando a uma página feita apenas como conteúdo adicional e puramente recreativo. Não leve nada a sério")) {
+                window.location.href = "Animais_Super_Exóticos.html";
+            }
+        }
+    </script>
+</body>
+</html>

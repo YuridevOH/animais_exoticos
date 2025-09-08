@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cacatua</title>
+
+    <link rel="stylesheet" href="css/estilo.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jaro:opsz@6..72&display=swap">
+    <link rel="icon" href="imagens/icones/cacatua.png" type="image/png">
+
+    <style>
+        /* Formatação de texto */
+        h2, h3, h4, h5, h6, a {
+            font-family: 'Jaro', sans-serif;
+            color: rgb(0, 0, 0); /* Cor do texto */
+        }
+
+        h1 {
+            font-family: 'Jaro', sans-serif;
+            color: rgb(0, 217, 255); /* Cor do texto */
+        }
+
+        /* Quebra de texto automática */
+        p {
+            word-wrap: break-word;
+        }
+
+        /* Margem inferior para evitar que o footer tampe o texto */
+        .content {
+            margin-bottom: 50px;
+        }
+
+        /* Estilos para a caixa da imagem */
+        .imagem-box {
+            max-width: 50%; /* Largura máxima */
+            margin: 0 auto; /* Centralizar na página */
+            text-align: center; /* Alinhar conteúdo */
+        }
+
+        /* Estilos para a caixa do texto */
+        .texto-box {
+            background-color: #f8f9fa; /* Cor de fundo */
+            padding: 20px; /* Espaçamento interno */
+            border-radius: 10px; /* Borda arredondada */
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Sombra */
+            max-width: 80%; /* Largura máxima */
+            margin: 0 auto; /* Centralizar na página */
+            text-align: justify; /* Alinhar texto */
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Cacatua</h1>
+        <br>
+        <nav>
+            <ul>
+                <li><a href="Index.html">Home Page</a></li>
+                <li><a href="Cacatua.html">Cacatua</a></li>
+                <li><a href="Jiboia.html">Jiboia</a></li>
+                <li><a href="Tartaruga-tigre-d’água.html">Tartaruga-tigre-d’água</a></li>
+                <li><a href="Rato_Twister.html">Rato Twister</a></li>
+                <li><a href="#" onclick="confirmar()">Animais Super Exóticos</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="content">
+        <h2>Descrição da Cacatua</h2>
+        <div class="imagem-box">
+            <img src="imagens/cacatua.jpg" alt="Cacatua" style="max-width: 100%; height: auto;">
+        </div>
+        <div class="texto-box">
+            <p style="font-size: 24px;">A cacatua é uma ave exótica e sociável, conhecida por sua crista de penas eréteis e sua capacidade de imitar sons e palavras. 
+                Ela requer cuidados específicos, incluindo uma dieta balanceada, espaço para voar e interação social. 
+                As cacatuas são animais fascinantes, mas exigem atenção e compromisso por parte de seus cuidadores.</p>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2024 Animais exóticos - Todos os direitos reservados</p>
+    </footer>
+
+    <script>
+        function confirmar() {
+            if (confirm("Ao apertar 'ok', você será mandando a uma página feita apenas como conteúdo adicional e puramente recreativo. Não leve nada a sério")) {
+                window.location.href = "Animais_Super_Exóticos.html";
+            }
+        }
+    </script>
+</body>
+</html>
